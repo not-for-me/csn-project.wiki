@@ -1,6 +1,7 @@
 # Installation
 
 ## Required Software
+* JDK 7
 * MySQL 5.x 
 * MongoDB 2.x
 * Tomcat 7.x
