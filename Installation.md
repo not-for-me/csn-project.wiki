@@ -6,6 +6,7 @@
 * MySQL 5.x 
 * MongoDB 2.x
 * Tomcat 7.x
+* git
 
 
 ## System environment
