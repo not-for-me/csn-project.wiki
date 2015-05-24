@@ -1,13 +1,18 @@
 # Installation
 
 ## Required Software
-* JDK 7
+* JDK 8
+* Maven 3
 * MySQL 5.x 
 * MongoDB 2.x
 * Tomcat 7.x
 
+
 ## System environment
 * CentOS 6
+
+### Install JDK
+* http://tecadmin.net/install-java-8-on-centos-rhel-and-fedora/
 
 ### Install Mysql
 ```Shell
