@@ -10,7 +10,7 @@
 
 
 ## System environment
-* CentOS 6
+* I tested CSN runtime system on CentOS 7
 
 ### Install JDK
 * http://tecadmin.net/install-java-8-on-centos-rhel-and-fedora/
@@ -35,9 +35,9 @@
 
 ### Tomcat Install
 ```Shell
-# wget http://apache.mirror.cdnetworks.com/tomcat/tomcat-7/v7.0.57/bin/apache-tomcat-7.0.57.tar.gz
-# tar xzf apache-tomcat-7.0.57.tar.gz -C /usr/share/
-# mv /usr/share/apache-tomcat-7.0.57/ /usr/share/tomcat7
+# sudo wget http://mirror.apache-kr.org/tomcat/tomcat-8/v8.0.23/bin/apache-tomcat-8.0.23.tar.gz
+# sudo tar xzf apache-tomcat-8.0.23.tar.gz -C /usr/share/
+# sudo mv /usr/share/apache-tomcat-8.0.23/ /usr/share/tomcat8
 ```
 ### Packaging
 * csn-middleware 폴더에서 먼저 csn-middleware.jar를 패키징
